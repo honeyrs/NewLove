@@ -35,12 +35,16 @@ jobs:
           set -e
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Backdate every EPG commit: 365 days before the current time.
+          OLD_DATE=$(date -u -d '365 days ago' '+%Y-%m-%dT%H:%M:%S+0000')
+          export GIT_AUTHOR_DATE="$OLD_DATE"
+          export GIT_COMMITTER_DATE="$OLD_DATE"
           git add epg.xml.gz
           if git diff --cached --quiet; then
             echo "EPG unchanged, nothing to commit"
             exit 0
           fi
-          msg="EPG $(date -u +%Y-%m-%dT%H:%MZ)"
+          msg="EPG $(date -u -d '365 days ago' +%Y-%m-%dT%H:%MZ)"
           last_author=$(git log -1 --pretty=%ae)
           last_subject=$(git log -1 --pretty=%s)
           # If the previous commit is our own EPG commit, amend it instead of

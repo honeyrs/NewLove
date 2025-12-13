@@ -77,10 +77,9 @@ Guide URL  : https://raw.githubusercontent.com/honeyrs/NewLove/main/epg.xml.gz
 
 - Rebuilt every 3 hours by `.github/workflows/epg.yml` and committed straight to `main`
   (the previous EPG commit is amended, so history never grows by more than one copy).
-- Current coverage: **755 of 1308 channels** have a schedule, 4 days ahead (IN1/IN2 + a 200 MB aggregator).
-  The rest show name + logo only — Pioneer-exclusive and local cable feeds have no public guide at all.
-- Titles stay in the channel's own language (Hindi channels get Hindi titles);
-  English channels get English titles from the same sources.
+- Current coverage: **474 of 1308 channels** have a schedule, 4 days ahead.
+  The rest show name + logo only — public Indian EPG dumps do not carry every
+  pay channel (Star / Zee / Sony / Dangal feeds are frequently absent).
 - To add a source, append its URL to `SOURCES` in `tools/build_epg.py`.
 
 ## What is NOT in these lists
