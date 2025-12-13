@@ -1,0 +1,883 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="pioneer-1755-zee-news" tvg-chno="78" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ZEE_NEWS.webp" group-title="News",78. ZEE NEWS
+http://202.65.134.50/live/1755/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1753-zee-news-hd" tvg-chno="79" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ZEE_NEWS.webp" group-title="News",79. ZEE NEWS HD
+http://202.65.134.50/live/1753/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1549-zee-bharat" tvg-chno="81" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Zee_Bharat.webp" group-title="News",81. Zee Bharat
+http://202.65.134.50/live/1549/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1157-1st-india-news" tvg-chno="120" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/First_India_News.webp" group-title="News",120. 1ST INDIA NEWS
+http://202.65.134.50/live/1157/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-300-aaj-tak" tvg-chno="121" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Aaj_Tak.webp" group-title="News",121. AAJ TAK
+http://202.65.134.50/live/300/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-347-aaj-tak-hd" tvg-chno="122" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/AAJ_TAK_HD.webp" group-title="News",122. AAJ TAK HD
+http://202.65.134.50/live/347/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-427-abp-ganga" tvg-chno="123" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ABP_Ganga.webp" group-title="News",123. ABP GANGA
+http://202.65.134.50/live/427/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1057-abp-news" tvg-chno="124" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ABP_NEWS.webp" group-title="News",124. ABP NEWS
+http://202.65.134.50/live/1057/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1051-bansal-news" tvg-chno="125" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Bansal_News.webp" group-title="News",125. BANSAL NEWS
+http://202.65.134.50/live/1051/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1495-bharat-24-vision" tvg-chno="126" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Bharat_24.webp" group-title="News",126. BHARAT 24 VISION
+http://202.65.134.50/live/1495/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1139-bharat-express" tvg-chno="127" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Bharat_Express.webp" group-title="News",127. BHARAT EXPRESS
+http://202.65.134.50/live/1139/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1620-bharat-samachar" tvg-chno="128" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Bharat_Samachar.webp" group-title="News",128. BHARAT SAMACHAR
+http://202.65.134.50/live/1620/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-12-dd-news" tvg-chno="130" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/DD_News.webp" group-title="News",130. DD NEWS
+http://202.65.134.50/live/12/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-19-dd-news-hd" tvg-chno="131" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/DD_News_HD.webp" group-title="News",131. DD NEWS HD
+http://202.65.134.50/live/19/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1518-fast-1" tvg-chno="132" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/FAST-1.jpg" group-title="News",132. FAST 1
+http://202.65.134.50/live/1518/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-297-good-news-today" tvg-chno="133" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/GNT.webp" group-title="News",133. GOOD NEWS TODAY
+http://202.65.134.50/live/297/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-274-gulistan-news" tvg-chno="134" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/GULISTAN-NEWS.png" group-title="News",134. GULISTAN NEWS
+http://202.65.134.50/live/274/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1041-hindi-kabar" tvg-chno="135" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Hindi_Khabar.webp" group-title="News",135. HINDI KABAR
+http://202.65.134.50/live/1041/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1463-hornbill-tv" tvg-chno="136" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/HORNBILL-TV.png" group-title="News",136. HORNBILL TV
+http://202.65.134.50/live/1463/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1740-india-news-haryana" tvg-chno="137" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/India_News_Haryana.webp" group-title="News",137. INDIA NEWS HARYANA
+http://202.65.134.50/live/1740/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1267-india-news-mp-cg" tvg-chno="138" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/INDIA-NEWS-MP-CG.png" group-title="News",138. INDIA NEWS MP/CG
+http://202.65.134.50/live/1267/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1283-india-news-national" tvg-chno="139" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/India_News.webp" group-title="News",139. INDIA NEWS NATIONAL
+http://202.65.134.50/live/1283/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1496-india-news-punjabi" tvg-chno="140" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/India_News_Punjab.webp" group-title="News",140. INDIA NEWS PUNJABI
+http://202.65.134.50/live/1496/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1532-india-news-rajasthan" tvg-chno="141" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/India_News_Rajasthan.webp" group-title="News",141. INDIA NEWS RAJASTHAN
+http://202.65.134.50/live/1532/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-405-india-news-up-uk" tvg-chno="142" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/INDIA-NEWS-UP-UK.png" group-title="News",142. INDIA NEWS UP/UK
+http://202.65.134.50/live/405/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1043-india-tv" tvg-chno="143" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/INDIA_TV.webp" group-title="News",143. INDIA TV
+http://202.65.134.50/live/1043/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-237-india-voice" tvg-chno="144" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/INDIA-VOICE.png" group-title="News",144. INDIA VOICE
+http://202.65.134.50/live/237/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-219-inh-24x7" tvg-chno="145" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/INH-24X7.png" group-title="News",145. INH 24X7
+http://202.65.134.50/live/219/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1387-jan-tv" tvg-chno="146" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Jan_TV.webp" group-title="News",146. JAN TV
+http://202.65.134.50/live/1387/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1623-janta-tv" tvg-chno="147" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Janta_TV.webp" group-title="News",147. JANTA TV
+http://202.65.134.50/live/1623/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-469-k-news-india" tvg-chno="148" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/KNews_24X7.webp" group-title="News",148. K NEWS INDIA
+http://202.65.134.50/live/469/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1471-kashish-news" tvg-chno="149" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/KASHISH-NEWS.png" group-title="News",149. KASHISH NEWS
+http://202.65.134.50/live/1471/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1149-media9" tvg-chno="151" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Media_9.webp" group-title="News",151. MEDIA9
+http://202.65.134.50/live/1149/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-322-mh1-news" tvg-chno="152" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/MH1_News.webp" group-title="News",152. MH1 NEWS
+http://202.65.134.50/live/322/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-315-ndtv" tvg-chno="154" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NDTV.png" group-title="News",154. NDTV
+http://202.65.134.50/live/315/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-299-ndtv-india" tvg-chno="155" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NDTV_India.webp" group-title="News",155. NDTV INDIA
+http://202.65.134.50/live/299/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1488-ndtv-mpcg" tvg-chno="156" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NDTV_MPCG.webp" group-title="News",156. NDTV MPCG
+http://202.65.134.50/live/1488/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1490-nepal-1" tvg-chno="157" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Nepal_One.webp" group-title="News",157. NEPAL 1
+http://202.65.134.50/live/1490/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-251-news-1-india" tvg-chno="158" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_1_India.webp" group-title="News",158. NEWS 1 INDIA
+http://202.65.134.50/live/251/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-268-news-1st-kannada" tvg-chno="159" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/First_India_News.webp" group-title="News",159. News 1st Kannada
+http://202.65.134.50/live/268/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-253-news-24" tvg-chno="160" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS-24.png" group-title="News",160. NEWS 24
+http://202.65.134.50/live/253/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-273-news-india-24-x-7" tvg-chno="161" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_India_24X7.webp" group-title="News",161. News India 24 x 7
+http://202.65.134.50/live/273/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1493-news-nation" tvg-chno="162" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NEWS_NATION.webp" group-title="News",162. NEWS NATION
+http://202.65.134.50/live/1493/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1275-news-world" tvg-chno="163" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS-WORLD.unknown" group-title="News",163. NEWS WORLD
+http://202.65.134.50/live/1275/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-364-news18-bihar-jharkhand" tvg-chno="164" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS18-BIHAR---JHARKHAND.png" group-title="News",164. News18 Bihar / Jharkhand
+http://202.65.134.50/live/364/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-289-news18-delhi-ncr-jammu-kashmir" tvg-chno="165" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS18-DELHI-NCR-JAMMU-KASHMIR.jpg" group-title="News",165. News18 DELHI NCR/JAMMU/KASHMIR
+http://202.65.134.50/live/289/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-366-news18-india" tvg-chno="166" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News18_India.webp" group-title="News",166. News18 India
+http://202.65.134.50/live/366/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-362-news18-madhya-prades-chhattisgarh" tvg-chno="167" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS18-MADHYA-PRADES---CHHATTISGARH.png" group-title="News",167. News18 Madhya Prades / Chhattisgarh
+http://202.65.134.50/live/362/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-360-news18-punjab-haryana-himachal" tvg-chno="168" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS18-PUNJAB--HARYANA-HIMACHAL.png" group-title="News",168. NEWS18 PUNJAB/ HARYANA/HIMACHAL
+http://202.65.134.50/live/360/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-363-news18-rajasthan" tvg-chno="169" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_18_Rajasthan.webp" group-title="News",169. News18 Rajasthan
+http://202.65.134.50/live/363/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-361-news18-uttar-pradesh-uttarkhand" tvg-chno="170" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS18-UTTAR-PRADESH---UTTARKHAND.png" group-title="News",170. News18 Uttar Pradesh / Uttarkhand
+http://202.65.134.50/live/361/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1605-news24-mp-cg" tvg-chno="171" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_24_MPCG.webp" group-title="News",171. NEWS24 MP-CG
+http://202.65.134.50/live/1605/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1484-northeast-live" tvg-chno="172" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/North_East_Live.webp" group-title="News",172. NORTHEAST LIVE
+http://202.65.134.50/live/1484/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1509-raj-pariwar" tvg-chno="173" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/RAJ-PARIWAR.png" group-title="News",173. RAJ PARIWAR
+http://202.65.134.50/live/1509/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1053-republic-bharath" tvg-chno="174" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Republic_Bharat.webp" group-title="News",174. REPUBLIC BHARATH
+http://202.65.134.50/live/1053/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-223-sahana-news" tvg-chno="175" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/SAHANA-NEWS.png" group-title="News",175. SAHANA NEWS
+http://202.65.134.50/live/223/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-459-sathiyam-tv" tvg-chno="176" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Sathiyam_TV.webp" group-title="News",176. SATHIYAM TV
+http://202.65.134.50/live/459/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-417-soham" tvg-chno="177" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/SOHAM_TV.webp" group-title="News",177. SOHAM
+http://202.65.134.50/live/417/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1516-sudarshan" tvg-chno="178" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Sudarshan_News.webp" group-title="News",178. SUDARSHAN
+http://202.65.134.50/live/1516/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-465-swadesh-news" tvg-chno="179" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Swadesh_News.webp" group-title="News",179. SWADESH NEWS
+http://202.65.134.50/live/465/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-477-swaraj-express" tvg-chno="180" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Swaraj_Express.webp" group-title="News",180. SWARAJ EXPRESS
+http://202.65.134.50/live/477/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-218-times-now-navbharath-hd" tvg-chno="181" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Times_Now_Navbharat_HD.webp" group-title="News",181. TIMES NOW NAVBHARATH HD
+http://202.65.134.50/live/218/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-210-times-now-navbharath-sd" tvg-chno="182" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TIMES_NOW_NAVBHARAT.webp" group-title="News",182. TIMES NOW NAVBHARATH SD
+http://202.65.134.50/live/210/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1522-total-tv" tvg-chno="183" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Total_TV.webp" group-title="News",183. TOTAL TV
+http://202.65.134.50/live/1522/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-275-tv9-bharatvarsh" tvg-chno="184" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV9_Bharatvarsh.webp" group-title="News",184. TV9 BHARATVARSH
+http://202.65.134.50/live/275/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-246-vertent-samacharplus" tvg-chno="185" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/VERTENT_SAMACHAR_PLUS.webp" group-title="News",185. VERTENT SAMACHARPLUS
+http://202.65.134.50/live/246/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-240-vistaar-news" tvg-chno="186" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Vistaar_News.webp" group-title="News",186. VISTAAR NEWS
+http://202.65.134.50/live/240/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1556-zee-madhya-pradesh-chhattisgarh" tvg-chno="187" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ZEE_MP_Chhattisgarh.webp" group-title="News",187. ZEE MADHYA PRADESH CHHATTISGARH
+http://202.65.134.50/live/1556/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1560-zee-rajasthan-news" tvg-chno="188" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Zee_Rajasthan.webp" group-title="News",188. ZEE RAJASTHAN NEWS
+http://202.65.134.50/live/1560/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1557-zee-uttar-pradesh-uttarakhand" tvg-chno="189" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ZEE_UP_UK.webp" group-title="News",189. ZEE UTTAR PRADESH UTTARAKHAND
+http://202.65.134.50/live/1557/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-391-10tv" tvg-chno="281" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/10_TV_News.webp" group-title="News",281. 10TV
+http://202.65.134.50/live/391/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1055-4-sides-tv" tvg-chno="282" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/4-SIDES-TV.png" group-title="News",282. 4 Sides TV
+http://202.65.134.50/live/1055/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-232-6-tv" tvg-chno="283" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/6-TV.png" group-title="News",283. 6 TV
+http://202.65.134.50/live/232/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1211-99-tv" tvg-chno="284" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/99-TV.png" group-title="News",284. 99 TV
+http://202.65.134.50/live/1211/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-407-andhra-jyoti-abn" tvg-chno="285" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ABN_Andhra_Jyothi.webp" group-title="News",285. ANDHRA JYOTI(ABN)
+http://202.65.134.50/live/407/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1059-big-tv" tvg-chno="286" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Big_TV.webp" group-title="News",286. BIG TV
+http://202.65.134.50/live/1059/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1037-brk-news" tvg-chno="287" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/BRK_News.webp" group-title="News",287. BRK NEWS
+http://202.65.134.50/live/1037/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-425-cvr-news" tvg-chno="288" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/CVR_News.webp" group-title="News",288. CVR NEWS
+http://202.65.134.50/live/425/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-206-etv-andhra-pradesh" tvg-chno="289" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ETV_AP.webp" group-title="News",289. ETV ANDHRA PRADESH
+http://202.65.134.50/live/206/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-207-etv-telangana" tvg-chno="290" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ETV_Telangana.webp" group-title="News",290. ETV TELANGANA
+http://202.65.134.50/live/207/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-280-hmtv" tvg-chno="291" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/HMTV.webp" group-title="News",291. HMTV
+http://202.65.134.50/live/280/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-411-i-news" tvg-chno="292" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/I_News_Telugu.webp" group-title="News",292. I NEWS
+http://202.65.134.50/live/411/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-401-mahaa-news" tvg-chno="293" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Mahaa_TV.webp" group-title="News",293. MAHAA NEWS
+http://202.65.134.50/live/401/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-383-ntv" tvg-chno="294" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NTV.webp" group-title="News",294. NTV
+http://202.65.134.50/live/383/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-242-prime9-plus" tvg-chno="295" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/PRIME9-PLUS.png" group-title="News",295. Prime9 PLUS
+http://202.65.134.50/live/242/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-279-raj-news-telugu" tvg-chno="296" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Raj_News_Telugu.webp" group-title="News",296. RAJ NEWS TELUGU
+http://202.65.134.50/live/279/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-409-sakshi-tv" tvg-chno="297" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/SAKSHI_TV.webp" group-title="News",297. SAKSHI TV
+http://202.65.134.50/live/409/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-385-t-news" tvg-chno="298" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/T_News.webp" group-title="News",298. T NEWS
+http://202.65.134.50/live/385/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-387-tv5-news" tvg-chno="299" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV5.webp" group-title="News",299. TV5 NEWS
+http://202.65.134.50/live/387/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1-tv9-telugu" tvg-chno="300" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV9_Telugu.webp" group-title="News",300. TV9 TELUGU
+http://202.65.134.50/live/1/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-389-v6-news" tvg-chno="301" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/V6.webp" group-title="News",301. V6 NEWS
+http://202.65.134.50/live/389/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1119-kalaingar-seithigal" tvg-chno="366" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Seithigal.webp" group-title="News",366. KALAINGAR SEITHIGAL
+http://202.65.134.50/live/1119/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1606-malai-murasu-seithigal" tvg-chno="367" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Malai_Murasu_Seithikal.webp" group-title="News",367. MALAI MURASU SEITHIGAL
+http://202.65.134.50/live/1606/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1279-news-j" tvg-chno="368" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NewsJ.webp" group-title="News",368. NEWS J
+http://202.65.134.50/live/1279/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1433-news-tamil-24-7" tvg-chno="369" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS-TAMIL-24-7.png" group-title="News",369. NEWS TAMIL 24/7
+http://202.65.134.50/live/1433/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-355-news18-tamil-nadu" tvg-chno="370" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_18_Tamil_Nadu.webp" group-title="News",370. News18 Tamil Nadu
+http://202.65.134.50/live/355/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1498-news7-tamil" tvg-chno="371" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_7_Tamil.webp" group-title="News",371. NEWS7 TAMIL
+http://202.65.134.50/live/1498/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1383-peppers" tvg-chno="372" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Peppers_TV.webp" group-title="News",372. PEPPERS
+http://202.65.134.50/live/1383/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1245-polimer-news" tvg-chno="373" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Polimer_News.webp" group-title="News",373. POLIMER NEWS
+http://202.65.134.50/live/1245/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1261-puthiya-talaimuri" tvg-chno="374" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/PUTHIYA_THALAIMURAI.webp" group-title="News",374. PUTHIYA TALAIMURI
+http://202.65.134.50/live/1261/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-380-raj-news" tvg-chno="375" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Raj_News_Tamil.webp" group-title="News",375. RAJ NEWS
+http://202.65.134.50/live/380/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1347-sun-news" tvg-chno="376" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Sun_News.webp" group-title="News",376. SUN NEWS
+http://202.65.134.50/live/1347/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-973-thanthi-one" tvg-chno="377" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/THANTHI-ONE.jpg" group-title="News",377. THANTHI ONE
+http://202.65.134.50/live/973/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1612-thanthi-tv" tvg-chno="378" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Thanthi_TV.webp" group-title="News",378. THANTHI TV
+http://202.65.134.50/live/1612/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1531-win-tv" tvg-chno="379" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Win_TV_Tamil.webp" group-title="News",379. WIN TV
+http://202.65.134.50/live/1531/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-359-news18-kannada" tvg-chno="422" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News18_Kannada.webp" group-title="News",422. NEWS18 KANNADA
+http://202.65.134.50/live/359/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-247-power-tv" tvg-chno="423" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Power_TV.webp" group-title="News",423. POWER TV
+http://202.65.134.50/live/247/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-439-public-tv" tvg-chno="424" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Public_TV.webp" group-title="News",424. PUBLIC TV
+http://202.65.134.50/live/439/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-298-r-kannada" tvg-chno="425" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Republic_Kannada.webp" group-title="News",425. R KANNADA
+http://202.65.134.50/live/298/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1507-raj-news-kannada" tvg-chno="426" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Raj_News_Kannada.webp" group-title="News",426. RAJ NEWS KANNADA
+http://202.65.134.50/live/1507/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-445-suvarna-news" tvg-chno="427" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/SUVARNA_NEWS.webp" group-title="News",427. SUVARNA NEWS
+http://202.65.134.50/live/445/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1526-tv5-kannada" tvg-chno="428" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV5_Kannada.webp" group-title="News",428. TV5 KANNADA
+http://202.65.134.50/live/1526/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-3-tv9-kannada" tvg-chno="429" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV9_KANNADA.webp" group-title="News",429. TV9 KANNADA
+http://202.65.134.50/live/3/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-435-asianet-news" tvg-chno="461" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Asianet_News.webp" group-title="News",461. ASIANET NEWS
+http://202.65.134.50/live/435/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-255-big-tv-24x7" tvg-chno="462" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/BIG-TV-24X7.jpg" group-title="News",462. BIG TV 24X7
+http://202.65.134.50/live/255/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1466-janam" tvg-chno="463" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Janam_TV.webp" group-title="News",463. JANAM
+http://202.65.134.50/live/1466/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1467-jeevan-tv" tvg-chno="464" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Jeevan_TV.webp" group-title="News",464. JEEVAN TV
+http://202.65.134.50/live/1467/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1469-kairali-news" tvg-chno="465" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Kairali_News.webp" group-title="News",465. KAIRALI NEWS
+http://202.65.134.50/live/1469/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-463-manorama-news" tvg-chno="466" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Manorama_News.webp" group-title="News",466. MANORAMA NEWS
+http://202.65.134.50/live/463/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1477-mathrubhumi-news" tvg-chno="467" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Mathrubhumi_News.webp" group-title="News",467. MATHRUBHUMI NEWS
+http://202.65.134.50/live/1477/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1481-media-one" tvg-chno="468" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Media_One.webp" group-title="News",468. MEDIA ONE
+http://202.65.134.50/live/1481/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1629-news-malayalam-24x7" tvg-chno="469" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_Malayalam_24x7.webp" group-title="News",469. NEWS MALAYALAM 24x7
+http://202.65.134.50/live/1629/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-354-news18-kerala" tvg-chno="470" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News_18_Kerala.webp" group-title="News",470. NEWS18 KERALA
+http://202.65.134.50/live/354/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1508-raj-news-malayalam" tvg-chno="471" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Raj_News_Malayalam.webp" group-title="News",471. RAJ NEWS MALAYALAM
+http://202.65.134.50/live/1508/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1510-reporter-tv" tvg-chno="472" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Reporter_Live.webp" group-title="News",472. REPORTER TV
+http://202.65.134.50/live/1510/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1625-abp-ananda" tvg-chno="502" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ABP_ANANDA.webp" group-title="News",502. ABP ANANDA
+http://202.65.134.50/live/1625/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1249-calcutta-news" tvg-chno="503" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Calcutta_News.webp" group-title="News",503. CALCUTTA NEWS
+http://202.65.134.50/live/1249/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1529-ctvn-akd-plus" tvg-chno="504" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/CTVN_AKD_PLUS.webp" group-title="News",504. CTVN AKD PLUS
+http://202.65.134.50/live/1529/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1511-kolkata-tv" tvg-chno="505" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/KOLKATA_TV.webp" group-title="News",505. KOLKATA TV
+http://202.65.134.50/live/1511/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1639-news-live-bangla" tvg-chno="506" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS-LIVE-BANGLA.jpg" group-title="News",506. NEWS LIVE BANGLA
+http://202.65.134.50/live/1639/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-358-news18-bangla" tvg-chno="507" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NEWS18_BANGLA.webp" group-title="News",507. News18 Bangla
+http://202.65.134.50/live/358/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1377-nl-tv" tvg-chno="508" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NL-TV.png" group-title="News",508. NL TV
+http://202.65.134.50/live/1377/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1437-protidin-time" tvg-chno="509" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Pratidin_Time.webp" group-title="News",509. PROTIDIN TIME
+http://202.65.134.50/live/1437/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1233-r-plus" tvg-chno="510" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/R_Plus_News.webp" group-title="News",510. R PLUS
+http://202.65.134.50/live/1233/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-270-r-bangla" tvg-chno="511" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Republic_Bangla.webp" group-title="News",511. R. Bangla
+http://202.65.134.50/live/270/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1619-tv9-bangla" tvg-chno="512" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV9_Bangla.webp" group-title="News",512. TV9 BANGLA
+http://202.65.134.50/live/1619/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1751-zee-24-ghanta" tvg-chno="513" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/24_GHANTA.webp" group-title="News",513. ZEE 24 GHANTA
+http://202.65.134.50/live/1751/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-471-abp-majha" tvg-chno="532" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ABP_MAJHA.webp" group-title="News",532. ABP MAJHA
+http://202.65.134.50/live/471/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1465-jai-maharasthra" tvg-chno="533" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Jai_Maharashtra.webp" group-title="News",533. JAI MAHARASTHRA
+http://202.65.134.50/live/1465/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1491-news18-marathi" tvg-chno="534" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News18_Marathi.webp" group-title="News",534. NEWS18 MARATHI
+http://202.65.134.50/live/1491/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-437-saam-tv" tvg-chno="535" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/SAAM_TV.webp" group-title="News",535. SAAM TV
+http://202.65.134.50/live/437/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-2-tv9-marathi" tvg-chno="536" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV9_Marathi.webp" group-title="News",536. TV9 MARATHI
+http://202.65.134.50/live/2/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1749-zee-24-taas" tvg-chno="537" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ZEE_24_TAAS.webp" group-title="News",537. ZEE 24 TAAS
+http://202.65.134.50/live/1749/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1603-abp-sanjha" tvg-chno="545" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ABP_Sanjha.webp" group-title="News",545. ABP SANJHA
+http://202.65.134.50/live/1603/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1627-chardikla-time-tv" tvg-chno="546" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Chardikala_Time_TV.webp" group-title="News",546. CHARDIKLA TIME TV
+http://202.65.134.50/live/1627/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1502-ptc-news" tvg-chno="547" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/PTC_News.webp" group-title="News",547. PTC NEWS
+http://202.65.134.50/live/1502/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1759-zee-punjab-haryana-himachal" tvg-chno="548" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Zee_Punjab_Haryana_Himachal.webp" group-title="News",548. ZEE PUNJAB HARYANA HIMACHAL
+http://202.65.134.50/live/1759/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-423-abp-asmita" tvg-chno="560" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ABP_Asmita.webp" group-title="News",560. ABP ASMITA
+http://202.65.134.50/live/423/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-323-cnbc-bajaar" tvg-chno="561" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/CNBC_Bazaar.webp" group-title="News",561. CNBC BAJAAR
+http://202.65.134.50/live/323/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1462-gs-tv" tvg-chno="562" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/GS_TV.webp" group-title="News",562. GS TV
+http://202.65.134.50/live/1462/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1475-mantavya-24x7-news" tvg-chno="564" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Mantavya_TV.webp" group-title="News",564. Mantavya 24x7 News
+http://202.65.134.50/live/1475/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1472-news-capital-gujarathi" tvg-chno="565" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NEWS_CAPITAL_GUJARAT.webp" group-title="News",565. NEWS CAPITAL GUJARATHI
+http://202.65.134.50/live/1472/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-357-news18-gujarati" tvg-chno="566" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NEWS18_GUJARATI.webp" group-title="News",566. NEWS18 GUJARATI
+http://202.65.134.50/live/357/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-999-sandesh-news" tvg-chno="567" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/SANDESH-NEWS.png" group-title="News",567. SANDESH NEWS
+http://202.65.134.50/live/999/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-259-tv13-gujarati" tvg-chno="568" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/TV13-GUJARATI.png" group-title="News",568. TV13 GUJARATI
+http://202.65.134.50/live/259/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-4-tv9-gujarati" tvg-chno="569" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TV9_Gujrati.webp" group-title="News",569. TV9 GUJARATI
+http://202.65.134.50/live/4/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1744-vtv-news" tvg-chno="570" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/VTV_Gujarati_News.webp" group-title="News",570. VTV NEWS
+http://202.65.134.50/live/1744/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1550-zee-24-kalak" tvg-chno="571" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Zee_24_Kalak.webp" group-title="News",571. ZEE 24 KALAK
+http://202.65.134.50/live/1550/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1787-argus" tvg-chno="581" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ARGUS_TV.webp" group-title="News",581. ARGUS
+http://202.65.134.50/live/1787/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1470-kalinga-tv" tvg-chno="582" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/KALINGA_TV.webp" group-title="News",582. KALINGA TV
+http://202.65.134.50/live/1470/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1789-kanak-news" tvg-chno="583" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/KANAK-NEWS.png" group-title="News",583. KANAK NEWS
+http://202.65.134.50/live/1789/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1017-mbc-tv" tvg-chno="584" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/MBC_TV.webp" group-title="News",584. MBC TV
+http://202.65.134.50/live/1017/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1486-nandigosha-tv" tvg-chno="585" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Nandighosha_TV.webp" group-title="News",585. NANDIGOSHA TV
+http://202.65.134.50/live/1486/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-365-news18-odia" tvg-chno="586" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/News18_Odiya.webp" group-title="News",586. NEWS18 ODIA
+http://202.65.134.50/live/365/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1600-otv" tvg-chno="587" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/OTV.webp" group-title="News",587. OTV
+http://202.65.134.50/live/1600/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1527-zee-delhi-ncr-haryana" tvg-chno="588" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Zee_Delhi_NCR_Haryana.webp" group-title="News",588. ZEE DELHI NCR HARYANA
+http://202.65.134.50/live/1527/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1539-zee-bihar-jharkhand" tvg-chno="602" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Zee_Bihar_Jharkhand.webp" group-title="News",602. ZEE BIHAR JHARKHAND
+http://202.65.134.50/live/1539/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-429-aljazeera" tvg-chno="628" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/ALJAZEERA.png" group-title="News",628. ALJAZEERA
+http://202.65.134.50/live/429/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1197-bbc-news" tvg-chno="629" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/BBC-NEWS.png" group-title="News",629. BBC News
+http://202.65.134.50/live/1197/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-314-cnbc-tv18" tvg-chno="630" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/CNBC_TV18.webp" group-title="News",630. CNBC TV18
+http://202.65.134.50/live/314/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-346-cnbc-tv18-prime" tvg-chno="631" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/CNBC-TV18-PRIME.png" group-title="News",631. CNBC TV18 PRIME
+http://202.65.134.50/live/346/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1273-cnn-international" tvg-chno="632" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/CNN.webp" group-title="News",632. CNN INTERNATIONAL
+http://202.65.134.50/live/1273/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-312-cnn-news18" tvg-chno="633" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/CNN_News18.webp" group-title="News",633. CNN NEWS18
+http://202.65.134.50/live/312/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-239-cvr-news-english" tvg-chno="634" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/CVR-NEWS-ENGLISH.png" group-title="News",634. CVR NEWS ENGLISH
+http://202.65.134.50/live/239/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-20-dd-india-hd" tvg-chno="635" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/DD_India_HD.webp" group-title="News",635. DD INDIA HD
+http://202.65.134.50/live/20/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-431-dw-tv" tvg-chno="636" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/DW-TV.png" group-title="News",636. DW TV
+http://202.65.134.50/live/431/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-214-et-now" tvg-chno="637" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ET_Now.webp" group-title="News",637. ET NOW
+http://202.65.134.50/live/214/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1413-goodnews-tv" tvg-chno="638" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/GOODNEWS_TV.webp" group-title="News",638. GOODNEWS TV
+http://202.65.134.50/live/1413/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-269-india-ahead" tvg-chno="639" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/India_Ahead.webp" group-title="News",639. INDIA AHEAD
+http://202.65.134.50/live/269/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-209-india-today" tvg-chno="640" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/India_Today.webp" group-title="News",640. INDIA TODAY
+http://202.65.134.50/live/209/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-211-mirror-now" tvg-chno="641" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Mirror_Now.webp" group-title="News",641. MIRROR NOW
+http://202.65.134.50/live/211/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1049-newsx-world" tvg-chno="642" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWSX-WORLD.png" group-title="News",642. NEWSX WORLD
+http://202.65.134.50/live/1049/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-455-nhk-world-japan" tvg-chno="643" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NHK-WORLD-JAPAN.png" group-title="News",643. NHK WORLD JAPAN
+http://202.65.134.50/live/455/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1608-r-business" tvg-chno="644" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/R-BUSINESS.png" group-title="News",644. R BUSINESS
+http://202.65.134.50/live/1608/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-271-republic-tv" tvg-chno="645" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/Republic_TV.webp" group-title="News",645. REPUBLIC TV
+http://202.65.134.50/live/271/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1127-times-now" tvg-chno="646" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TIMES_NOW.webp" group-title="News",646. TIMES NOW
+http://202.65.134.50/live/1127/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1195-times-now-world" tvg-chno="647" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/TIMES-NOW-WORLD.png" group-title="News",647. TIMES NOW WORLD
+http://202.65.134.50/live/1195/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-266-trt-world-hd" tvg-chno="648" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/TRT_WORLD_HD.webp" group-title="News",648. TRT WORLD HD
+http://202.65.134.50/live/266/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1757-wion" tvg-chno="649" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/WION.webp" group-title="News",649. WION
+http://202.65.134.50/live/1757/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1325-dy365" tvg-chno="676" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/DY_365.webp" group-title="News",676. DY365
+http://202.65.134.50/live/1325/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1643-nd-24" tvg-chno="677" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/ND24.webp" group-title="News",677. ND 24
+http://202.65.134.50/live/1643/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1494-news-time" tvg-chno="678" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS-TIME.png" group-title="News",678. NEWS TIME
+http://202.65.134.50/live/1494/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1641-nktv-bangla" tvg-chno="679" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NK_TV.webp" group-title="News",679. NKTV BANGLA
+http://202.65.134.50/live/1641/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1640-nktv-plus" tvg-chno="680" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NK_TV.webp" group-title="News",680. NKTV PLUS
+http://202.65.134.50/live/1640/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1007-4tv-news" tvg-chno="687" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/4_TV_News.webp" group-title="News",687. 4TV NEWS
+http://202.65.134.50/live/1007/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-433-munsif-tv" tvg-chno="688" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/MUNSIF-TV.png" group-title="News",688. MUNSIF TV
+http://202.65.134.50/live/433/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1523-ne-news" tvg-chno="697" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NE_NEWS.webp" group-title="News",697. NE News
+http://202.65.134.50/live/1523/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-356-news18-assam-north-east" tvg-chno="698" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/NEWS18-ASSAM---NORTH-EAST.png" group-title="News",698. News18 Assam / North East
+http://202.65.134.50/live/356/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1519-prag-news" tvg-chno="699" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/PRAG.webp" group-title="News",699. PRAG NEWS
+http://202.65.134.50/live/1519/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1571-news-live" tvg-chno="700" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/NEWS_LIVE.webp" group-title="News",700. NEWS LIVE
+http://202.65.134.50/live/1571/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-244-da-news-plus" tvg-chno="701" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/DA_News_Plus.webp" group-title="News",701. DA NEWS PLUS
+http://202.65.134.50/live/244/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-258-assam-talks" tvg-chno="702" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/images/ASSAM-TALKS.png" group-title="News",702. ASSAM TALKS
+http://202.65.134.50/live/258/master.m3u8
+#EXTINF:-1 tvg-id="abp-news-1080p" tvg-chno="736" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-news-in.png" group-title="News",736. ABP News HD
+https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
+#EXTINF:-1 tvg-id="ashwaveega-news-24x7-720p" tvg-chno="737" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Ashwaveega_News_24x7.png" group-title="News",737. Ashwaveega News 24x7 HD
+https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8
+#EXTINF:-1 tvg-id="awaaz-india-tv-720p-not-24-7" tvg-chno="738" tvg-logo="https://i.imgur.com/eKQs51V.png" group-title="News",738. Awaaz India TV HD
+https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
+#EXTINF:-1 tvg-id="good-news-today-1080p" tvg-chno="739" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_NEWS_TODAY/images/LOGO_HD/image.png" group-title="News",739. Good News Today HD
+https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8
+#EXTINF:-1 tvg-id="india-tv-1080p" tvg-chno="740" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/india-tv-in.png" group-title="News",740. India TV HD
+https://vg-indiatv-waves.vgcdn.net/vglive-sk-394591/playlist.m3u8
+#EXTINF:-1 tvg-id="india-tv-speed-news-1080p" tvg-chno="741" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS/images/LOGO_HD/image.png" group-title="News",741. India TV Speed News HD
+https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8
+#EXTINF:-1 tvg-id="ndtv-india-1080p" tvg-chno="742" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-india-in.png" group-title="News",742. NDTV India HD
+https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8
+#EXTINF:-1 tvg-id="news18-india-1080p" tvg-chno="744" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-india-in.png" group-title="News",744. News18 India HD
+https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="republic-bharat-1080p" tvg-chno="745" tvg-logo="https://dtil.tmsimg.com/assets/s143724_ld_h15_aa.png?lock=720x540" group-title="News",745. Republic Bharat HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/RepublicBharat.m3u8
+#EXTINF:-1 tvg-id="sadhna-plus-news-720p" tvg-chno="746" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sadhna-plus-news-in.png" group-title="News",746. Sadhna Plus News HD
+https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="times-now-navbharat" tvg-chno="748" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/times-now-navbharat-in.png" group-title="News",748. Times Now Navbharat HD
+https://d1rc86nwwc9fag.cloudfront.net/v1/vglive-sk-717514/timesnow_navbharat_600k.m3u8
+#EXTINF:-1 tvg-id="tv9-bharatvarsh-1080p" tvg-chno="749" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/tv9-bharatvarsh-in.png" group-title="News",749. TV9 Bharatvarsh HD
+https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
+#EXTINF:-1 tvg-id="zee-bharat-720p" tvg-chno="750" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bharat-in.png" group-title="News",750. Zee Bharat HD
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-news-24-mp-chhattisgarh-576p" tvg-chno="751" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS24_MPCG/images/LOGO_HD/image.png" group-title="News",751. News 24 MP & Chhattisgarh
+https://fta.ektv.in/live/303/master.m3u8
+#EXTINF:-1 tvg-id="sadhna-news-madhya-pradesh-chhattisgarh-576p" tvg-chno="752" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sadhna-news-madhya-pradesh-chhattisgarh-in.png" group-title="News",752. Sadhna News Madhya Pradesh/Chhattisgarh
+https://mumt04.tangotv.in/m18aqlK4SADHNEWSPMRAJ/index.m3u8
+#EXTINF:-1 tvg-id="ekushey-tv-480p" tvg-chno="814" tvg-logo="https://i.imgur.com/lRpkGHj.png" group-title="News",814. Ekushey TV
+https://ekusheyserver.com/etvlivesn.m3u8
+#EXTINF:-1 tvg-id="nan-tv-720p" tvg-chno="815" tvg-logo="https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png" group-title="News",815. Nan TV HD
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="news-21-bangla-tv-1080p" tvg-chno="816" tvg-logo="https://i.imgur.com/ijuJfmd.png" group-title="News",816. News 21 Bangla TV HD
+http://103.190.133.68:1935/news21live/live/playlist.m3u8
+#EXTINF:-1 tvg-id="probashi-tv-news-1080p" tvg-chno="817" tvg-logo="https://i.imgur.com/7oTsfQ4.png" group-title="News",817. Probashi TV News HD
+http://158.69.24.53:8080/probashi_tv/index.m3u8
+#EXTINF:-1 tvg-id="india-today-hd" tvg-chno="828" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TODAY/images/LOGO_HD/image.png" group-title="News",828. India Today TV HD
+https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
+#EXTINF:-1 tvg-id="ndtv-24x7" tvg-chno="829" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-24x7-in.png" group-title="News",829. NDTV 24x7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1 tvg-id="mirror-now" tvg-chno="830" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mirror-now-in.png" group-title="News",830. Mirror Now HD
+https://d1rc86nwwc9fag.cloudfront.net/v1/vglive-sk-310426/timesnow_mirrornow_600k.m3u8
+#EXTINF:-1 tvg-id="9-plus-news-1080p" tvg-chno="1000" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9plusnews.png" group-title="News",1000. 9 Plus News HD
+https://stream.ottlive.co.in/9plusnews/index.m3u8
+#EXTINF:-1 tvg-id="10-tv-720p" tvg-chno="1001" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png" group-title="News",1001. 10 TV HD
+https://mumbai-edge.smartplaytv.in/10TV/index.m3u8
+#EXTINF:-1 tvg-id="24-news-576p" tvg-chno="1003" tvg-logo="https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png" group-title="News",1003. 24 News
+https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
+#EXTINF:-1 tvg-id="99tv-720p" tvg-chno="1004" tvg-logo="https://i.imgur.com/dZA4gel.png" group-title="News",1004. 99tv HD
+https://cdn.pishow.tv/ott/live/1211/master.m3u8
+#EXTINF:-1 tvg-id="aagaaz-times-1080p" tvg-chno="1005" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aagaaztimes.png" group-title="News",1005. Aagaaz Times HD
+https://live1.ottlive.co.in/aagaaztimes/index.m3u8
+#EXTINF:-1 tvg-id="aaj-ki-khabar-1080p" tvg-chno="1006" tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png" group-title="News",1006. Aaj Ki Khabar HD
+https://stream.ottlive.co.in/aajkikhabar/index.m3u8
+#EXTINF:-1 tvg-id="abn-andhra-jyoti-1080p" tvg-chno="1007" tvg-logo="https://dtil.tmsimg.com/assets/s142517_ld_h15_aa.png?lock=720x540" group-title="News",1007. ABN Andhra Jyoti HD
+https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
+#EXTINF:-1 tvg-id="abp-ananda-1080p" tvg-chno="1008" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-ananda-in.png" group-title="News",1008. ABP Ananda HD
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+#EXTINF:-1 tvg-id="abp-asmita-1080p" tvg-chno="1009" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-asmita-in.png" group-title="News",1009. ABP Asmita HD
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
+#EXTINF:-1 tvg-id="abp-ganga-1080p" tvg-chno="1010" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-ganga-in.png" group-title="News",1010. ABP Ganga HD
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
+#EXTINF:-1 tvg-id="akd-calcutta-news-1080p" tvg-chno="1011" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Calcutta%20News.png" group-title="News",1011. AKD Calcutta News HD
+https://live.legitpro.co.in/cnnnews/index.m3u8
+#EXTINF:-1 tvg-id="akhon-kolkata-478p" tvg-chno="1012" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ekhonkolkata.png" group-title="News",1012. Akhon Kolkata
+https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
+#EXTINF:-1 tvg-id="ananda-barta-720p" tvg-chno="1013" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_Barta.png" group-title="News",1013. Ananda Barta HD
+https://account19.livebox.co.in/Anandabarta2hls/live.m3u8
+#EXTINF:-1 tvg-id="anb-news-1080p" tvg-chno="1014" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ANB_NEWS/images/LOGO_HD/image.png" group-title="News",1014. ANB News HD
+https://stream.ottlive.co.in/anb/index.m3u8
+#EXTINF:-1 tvg-id="apn-576p" tvg-chno="1015" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png" group-title="News",1015. Apn
+https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8
+#EXTINF:-1 tvg-id="argus-news-576p" tvg-chno="1016" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ARGUS/images/LOGO_HD/image.png" group-title="News",1016. Argus News
+https://mumt05.tangotv.in/87NeALx2ARGUSNEWS/index.m3u8
+#EXTINF:-1 tvg-id="asian-news-1080p" tvg-chno="1017" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Asian_News.png" group-title="News",1017. Asian News HD
+https://stream.ottlive.co.in/asiannews/index.m3u8
+#EXTINF:-1 tvg-id="asianet-suvarna-news-720p" tvg-chno="1019" tvg-logo="https://dtil.tmsimg.com/assets/s142682_ld_h15_aa.png?lock=720x540" group-title="News",1019. Asianet Suvarna News HD
+https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
+#EXTINF:-1 tvg-id="atn-samachar-1080p" tvg-chno="1020" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ATN_Samachar.png" group-title="News",1020. ATN Samachar HD
+https://newsliveindia.com:4433/atn/index.m3u8
+#EXTINF:-1 tvg-id="bangla-jago-720p" tvg-chno="1022" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" group-title="News",1022. Bangla Jago HD
+https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
+#EXTINF:-1 tvg-id="bansal-news-1080p" tvg-chno="1023" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/bansal-news-in.png" group-title="News",1023. Bansal News HD
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/4f8d92312b9a4783bbd706cf7ed86085/index.m3u8
+#EXTINF:-1 tvg-id="bharat24-1080p" tvg-chno="1024" tvg-logo="https://dtil.tmsimg.com/assets/s142710_ld_h15_aa.png?lock=720x540" group-title="News",1024. Bharat24 HD
+https://vglivessai.akamaized.net/ptnr-lg/title-Bharat24News_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ebcf5152-686a-43ae-ad13-15bc198112b7/index.m3u8
+#EXTINF:-1 tvg-id="bharat-atoz-720p" tvg-chno="1025" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_AtoZ.png" group-title="News",1025. Bharat AtoZ HD
+https://live.ekamraott.com/4tv/bharata2z/index.m3u8
+#EXTINF:-1 tvg-id="bharat-express-1080p" tvg-chno="1026" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHARAT_EXPRESS/images/LOGO_HD/image.png" group-title="News",1026. Bharat Express HD
+https://stream.ottlive.co.in/bharatexpress/index.m3u8
+#EXTINF:-1 tvg-id="bhi-channel-720p" tvg-chno="1027" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BHI.png" group-title="News",1027. BHI Channel HD
+https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
+#EXTINF:-1 tvg-id="big-tv-24x7-1080p" tvg-chno="1028" tvg-logo="https://i.postimg.cc/rpHrRxR5/big_tv_malayalam.png" group-title="News",1028. Big TV 24x7 HD
+https://stream.ottlive.co.in/bigtvmalayalam/index.m3u8
+#EXTINF:-1 tvg-id="big-tv-1080p" tvg-chno="1029" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Big_TV.png" group-title="News",1029. Big TV HD
+https://stream.ottlive.co.in/bigtv/index.m3u8
+#EXTINF:-1 tvg-id="bstv-india-720p" tvg-chno="1031" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png" group-title="News",1031. BSTV (India) HD
+https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="bt-tv-720p" tvg-chno="1032" tvg-logo="https://akm-img-a-in.tosshub.com/businesstoday/resource/img/best-bank-new.png" group-title="News",1032. Bt TV HD
+https://feeds.intoday.in/bttv/itgd.m3u8
+#EXTINF:-1 tvg-id="chardikla-gurbaani-tv-1080p" tvg-chno="1033" tvg-logo="https://i.imgur.com/NXD8CPq.png" group-title="News",1033. Chardikla Gurbaani TV HD
+https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
+#EXTINF:-1 tvg-id="chardikla-time-tv-1080p" tvg-chno="1034" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/chardikla-time-tv-in.png" group-title="News",1034. Chardikla Time TV HD
+https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8
+#EXTINF:-1 tvg-id="chardikla-time-tv-north-america-1080p" tvg-chno="1035" tvg-logo="https://i.imgur.com/IUeMFey.jpg" group-title="News",1035. Chardikla Time TV North America HD
+https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
+#EXTINF:-1 tvg-id="cnbc-awaaz-1080p" tvg-chno="1036" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cnbc-awaaz-in.png" group-title="News",1036. CNBC Awaaz HD
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="cnbc-bajar-1080p" tvg-chno="1037" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCBajar.png" group-title="News",1037. CNBC Bajar HD
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="cnbc-tv18-1080p" tvg-chno="1038" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cnbc-tv18-in.png" group-title="News",1038. Cnbc Tv18 HD
+https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="cnbc-tv18-prime-hd-1080p" tvg-chno="1039" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cnbc-tv18-prime-hd-in.png" group-title="News",1039. CNBC TV18 Prime HD
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="cnews-bharat-720p" tvg-chno="1040" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/C_News_Bharat.png" group-title="News",1040. Cnews Bharat HD
+https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="cnn-news-18-1080p" tvg-chno="1041" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/cnn-news-18-in.png" group-title="News",1041. CNN News 18 HD
+https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="ctvn-akd-plus-1080p" tvg-chno="1042" tvg-logo="https://dtil.tmsimg.com/assets/s142754_ld_h15_aa.png?lock=720x540" group-title="News",1042. CTVN AKD Plus HD
+https://live.legitpro.co.in/ctvnakdplus/index.m3u8
+#EXTINF:-1 tvg-id="cvr-english-720p" tvg-chno="1043" tvg-logo="https://i.imgur.com/k0WTQKi.png" group-title="News",1043. CVR English HD
+https://cdn.pishow.tv/ott/live/425/master.m3u8
+#EXTINF:-1 tvg-id="d5-channel-punjabi-1080p" tvg-chno="1044" tvg-logo="https://play-lh.googleusercontent.com/8zcsR5HWFk84RwYkA6r-OXvYzFtVBOmgnicCYMGXPAmMKEozaRQ9Idw4g2dljsIvZ5ES6r8G_lxs19IU9h-ADg" group-title="News",1044. D5 Channel Punjabi HD
+https://d5.tv360.ca:3453/live/cd5live.m3u8
+#EXTINF:-1 tvg-id="daily-post-tv-1080p" tvg-chno="1045" tvg-logo="https://papaji.freetvindia.com/media/Daily_post.png" group-title="News",1045. Daily Post TV HD
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/103b8dd3-a888-4d1d-89a5-8a4bc25e48c1/index.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-culture-news-dd-mizoram-576p" tvg-chno="1046" tvg-logo="https://i.imgur.com/I5zT1DG.png" group-title="News",1046. DD Mizoram
+https://fta.ektv.in/live/381/master.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-dnn-576p" tvg-chno="1047" tvg-logo="https://i.imgur.com/H5Kd0k6.png" group-title="News",1047. Dnn
+https://fta.ektv.in/live/592/master.m3u8
+#EXTINF:-1 tvg-id="ekamra-bharat-odia-400p" tvg-chno="1048" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="News",1048. Ekamra Bharat Odia
+https://live.ekamraott.com/bharat/bharat/index.m3u8
+#EXTINF:-1 tvg-id="etv-news-1080p" tvg-chno="1052" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETV_News.png" group-title="News",1052. ETV News HD
+https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-first-india-news-576p" tvg-chno="1054" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png" group-title="News",1054. First India News
+https://fta.ektv.in/live/596/master.m3u8
+#EXTINF:-1 tvg-id="gem-tv-720p" tvg-chno="1055" tvg-logo="https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png" group-title="News",1055. Gem TV HD
+https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="global-india-720p" tvg-chno="1056" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Global_India.png" group-title="News",1056. Global India HD
+https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
+#EXTINF:-1 tvg-id="global-punjab-1080p" tvg-chno="1057" tvg-logo="https://i.imgur.com/WDLqcWW.png" group-title="News",1057. Global Punjab HD
+https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8
+#EXTINF:-1 tvg-id="globe-tv-720p" tvg-chno="1058" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Globe_TV.png" group-title="News",1058. Globe TV HD
+https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
+#EXTINF:-1 tvg-id="goodnews-tv-720p" tvg-chno="1059" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOODNEWS_TV/images/LOGO_HD/image.png" group-title="News",1059. GoodNews TV HD
+https://bpgdlwwar3ze-hls-live.wmncdn.net/goodnews/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="gtc-news-1080p" tvg-chno="1060" tvg-logo="https://www.thegtcnetwork.com/gtc-news.png" group-title="News",1060. GTC News HD
+https://gtc.ottlive.co.in/gtcnews/index.m3u8
+#EXTINF:-1 tvg-id="guarantee-news-1080p" tvg-chno="1061" tvg-logo="https://media.licdn.com/dms/image/v2/D560BAQHYZzbGJ7ViZA/company-logo_200_200/company-logo_200_200/0/1728031377890?e=2147483647&v=beta&t=bIsZgNUCcg0M_-Zqeu5wKYgBt_1-pI798X9lP5CxhTM" group-title="News",1061. Guarantee News HD
+https://guaranteenews.in:8443/live/gnews/index.m3u8
+#EXTINF:-1 tvg-id="gujarat-first-1080p" tvg-chno="1062" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Gujarat_First_24x7.png" group-title="News",1062. Gujarat First HD
+https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8
+#EXTINF:-1 tvg-id="gulistan-news-1080p" tvg-chno="1063" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/gulistan-news-in.png" group-title="News",1063. Gulistan News HD
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8
+#EXTINF:-1 tvg-id="hamdard-tv-1080p" tvg-chno="1064" tvg-logo="https://i.ibb.co/JcD2xck/logo-hamda.png" group-title="News",1064. Hamdard TV HD
+https://tv.hamdardtv.com/hamdard/index.m3u8
+#EXTINF:-1 tvg-id="har-khabar-576p" tvg-chno="1065" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png" group-title="News",1065. Har Khabar
+https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="headlines-tripura-720p" tvg-chno="1066" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Headlines_Tripura.png" group-title="News",1066. Headlines Tripura HD
+https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
+#EXTINF:-1 tvg-id="high-news-480p" tvg-chno="1067" tvg-logo="https://pbs.twimg.com/profile_images/1104268476858937351/USUT4ykS_400x400.png" group-title="News",1067. High News
+https://highmedia.livebox.co.in/HIGHNEWShls/LIVE.m3u8
+#EXTINF:-1 tvg-id="hindi-khabar-1080p" tvg-chno="1068" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/hindi-khabar-in.png" group-title="News",1068. Hindi Khabar HD
+https://stream.ottlive.co.in/hindikhabar/index.m3u8
+#EXTINF:-1 tvg-id="hmtv-india-720p" tvg-chno="1069" tvg-logo="https://dtil.tmsimg.com/assets/s143136_ld_h15_aa.png?lock=720x540" group-title="News",1069. HMTV (India) HD
+https://cdn.pishow.tv/ott/live/280/master.m3u8
+#EXTINF:-1 tvg-id="hnn-24x7-576p" tvg-chno="1070" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/HNN24x7.png" group-title="News",1070. HNN 24x7
+https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8
+#EXTINF:-1 tvg-id="ibc-24-1080p" tvg-chno="1071" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ibc-24-in.png" group-title="News",1071. Ibc 24 HD
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/0bfbd0b9de7f4407949202296560c0fe/index.m3u8
+#EXTINF:-1 tvg-id="ind-24-720p" tvg-chno="1072" tvg-logo="https://i.imgur.com/exRpVmL.png" group-title="News",1072. Ind 24 HD
+https://livestream.jswk.online/ind24/live/index.m3u8
+#EXTINF:-1 tvg-id="india-daily-live-1080p" tvg-chno="1073" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_Daily_24x7.png" group-title="News",1073. India Daily Live HD
+https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-india-news-576p" tvg-chno="1074" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/india-news-in.png" group-title="News",1074. India News
+https://fta.ektv.in/live/297/master.m3u8
+#EXTINF:-1 tvg-id="india-news-gujarati-576p" tvg-chno="1075" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/India_News_Gujarat.png" group-title="News",1075. India News Gujarati
+https://cdn.pishow.tv/ott/live/339/master.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-india-news-madhya-pradesh-chhattisgarh-576p" tvg-chno="1076" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/india-news-madhya-pradesh-chhattisgarh-in.png" group-title="News",1076. India News Madhya Pradesh/Chhattisgarh
+https://fta.ektv.in/live/600/master.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-india-news-punjab-himachal-576p" tvg-chno="1077" tvg-logo="https://i.imgur.com/Mu1MPvt.png" group-title="News",1077. India News Punjab/Himachal
+https://fta.ektv.in/live/642/master.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-india-news-uttar-pradesh-576p" tvg-chno="1078" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/india-news-uttar-pradesh-in.png" group-title="News",1078. India News Uttar Pradesh
+https://fta.ektv.in/live/304/master.m3u8
+#EXTINF:-1 tvg-id="india-today-1080p" tvg-chno="1079" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/india-today-in.png" group-title="News",1079. India Today HD
+https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8
+#EXTINF:-1 tvg-id="indywood-tv-720p" tvg-chno="1080" tvg-logo="https://i.ibb.co/jT3NCPp/logo-tv.png" group-title="News",1080. Indywood TV HD
+https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8
+#EXTINF:-1 tvg-id="inews-720p" tvg-chno="1081" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/I_News.png" group-title="News",1081. INews HD
+https://cdn.pishow.tv/ott/live/411/master.m3u8
+#EXTINF:-1 tvg-id="jai-maharashtra-576p" tvg-chno="1082" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jai-maharashtra-in.png" group-title="News",1082. Jai Maharashtra
+https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
+#EXTINF:-1 tvg-id="janta-tv-1080p" tvg-chno="1084" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JANTA_TV/images/LOGO_HD/image.png" group-title="News",1084. Janta TV HD
+https://live.jswk.online/IK_RTPM/live/index.m3u8
+#EXTINF:-1 tvg-id="jantantra-tv-576p" tvg-chno="1085" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jantantra-tv-in.png" group-title="News",1085. Jantantra TV
+https://d1msejlow1t3l4.cloudfront.net/fta/jantantratv/playlist.m3u8
+#EXTINF:-1 tvg-id="jk-24x7-news-576p" tvg-chno="1086" tvg-logo="https://dtil.tmsimg.com/assets/s143237_ld_h9_aa.png?lock=720x540" group-title="News",1086. JK 24x7 News
+https://samitaorigin.tangotv.in/JKL24X7NEWS/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="kadak-1080p" tvg-chno="1088" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kadak.png" group-title="News",1088. Kadak HD
+https://n18syndication.akamaized.net/bpk-tv/Kadak_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="kairali-news-720p" tvg-chno="1089" tvg-logo="https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540" group-title="News",1089. Kairali News HD
+https://cdn.pishow.tv/ott/live/1469/master.m3u8
+#EXTINF:-1 tvg-id="kalaignar-seithigal-576p" tvg-chno="1090" tvg-logo="https://dtil.tmsimg.com/assets/s143769_ld_h15_aa.png?lock=720x540" group-title="News",1090. Kalaignar Seithigal
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/KalaignarSeithigal.m3u8
+#EXTINF:-1 tvg-id="kalinga-tv-720p" tvg-chno="1091" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KALINGA_TV/images/LOGO_HD/image.png" group-title="News",1091. Kalinga TV HD
+https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
+#EXTINF:-1 tvg-id="karnataka-news-beat-1080p" tvg-chno="1092" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png" group-title="News",1092. Karnataka News Beat HD
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d0f1a078-3293-4f87-80ac-34cff3279b0d/index.m3u8
+#EXTINF:-1 tvg-id="kashish-news-720p" tvg-chno="1093" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/kashish-news-in.png" group-title="News",1093. Kashish News HD
+https://server.thelegitpro.in/kashishnews/kashishnews/index.m3u8
+#EXTINF:-1 tvg-id="kbc-news-1080p" tvg-chno="1094" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/kbcnews.png" group-title="News",1094. KBC News HD
+https://stream.ottlive.co.in/kbcnews/index.m3u8
+#EXTINF:-1 tvg-id="kbp-times-1080p" tvg-chno="1095" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/KBPTimes.png" group-title="News",1095. KBP Times HD
+https://kbpnews.cloud/Kbptimes/Kbptimeslive/video.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-khabar-fast-576p" tvg-chno="1096" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Khabar_Fast.png" group-title="News",1096. Khabar Fast
+https://fta.ektv.in/live/740/master.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-khabrain-abhi-tak-576p" tvg-chno="1097" tvg-logo="https://dtil.tmsimg.com/assets/s143262_ld_h15_aa.png?lock=720x540" group-title="News",1097. Khabrain Abhi Tak
+https://fta.ektv.in/live/308/master.m3u8
+#EXTINF:-1 tvg-id="kolkata-tv-1080p" tvg-chno="1098" tvg-logo="https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540" group-title="News",1098. Kolkata TV HD
+https://cdn.ottlive.co.in/kolkatatv/index.m3u8
+#EXTINF:-1 tvg-id="live-times-720p" tvg-chno="1099" tvg-logo="https://www.livetimes.news/wp-content/uploads/2021/11/LT-logoConverted-01.png" group-title="News",1099. Live Times HD
+https://stream.ottlive.co.in/livetimetv/index.m3u8
+#EXTINF:-1 tvg-id="living-india-news-1080p" tvg-chno="1100" tvg-logo="https://i.imgur.com/YikaJvd.png" group-title="News",1100. Living India News HD
+https://livingindiaottlive.akamaized.net/livingindia/index.m3u8
+#EXTINF:-1 tvg-id="lokshahi-news-576p" tvg-chno="1101" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_LOKSHAHI/images/LOGO_HD/image.png" group-title="News",1101. Lokshahi News
+https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
+#EXTINF:-1 tvg-id="m-nadu-tv-576p" tvg-chno="1102" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/M_Nadu.png" group-title="News",1102. M Nadu TV
+https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/index.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-madhimugam-tv-576p" tvg-chno="1103" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png" group-title="News",1103. Madhimugam TV
+https://fta.ektv.in/live/711/master.m3u8
+#EXTINF:-1 tvg-id="mahaa-news-1080p" tvg-chno="1104" tvg-logo="https://i.imgur.com/buT76vR.png" group-title="News",1104. Mahaa News HD
+https://mumbai-edge.smartplaytv.in/MahaNews/index.m3u8
+#EXTINF:-1 tvg-id="mahua-khabar-1080p" tvg-chno="1105" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mahuakhabar.png" group-title="News",1105. Mahua Khabar HD
+https://cdn.ottlive.co.in/mahuakhabar/index.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-malai-murasu-tv-576p" tvg-chno="1106" tvg-logo="https://i.imgur.com/OC5TQxp.png" group-title="News",1106. Malai Murasu TV
+https://fta.ektv.in/live/690/master.m3u8
+#EXTINF:-1 tvg-id="manorama-news-1080p" tvg-chno="1107" tvg-logo="https://i.imgur.com/adjRrVx.png" group-title="News",1107. Manorama News HD
+https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8
+#EXTINF:-1 tvg-id="mantavya-news-576p" tvg-chno="1108" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mantavya_News.png" group-title="News",1108. Mantavya News
+https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
+#EXTINF:-1 tvg-id="mathrubhumi-news-720p" tvg-chno="1109" tvg-logo="https://i.imgur.com/diQftzP.png" group-title="News",1109. Mathrubhumi News HD
+https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
+#EXTINF:-1 tvg-id="media9-1080p" tvg-chno="1110" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png" group-title="News",1110. Media9 HD
+https://media9news.akamaized.net/media9/hls/media9tv.m3u8
+#EXTINF:-1 tvg-id="media-one-720p" tvg-chno="1111" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MEDIA_ONE/images/LOGO_HD/image.png" group-title="News",1111. Media One HD
+https://cdn.pishow.tv/ott/live/1481/master.m3u8
+#EXTINF:-1 tvg-id="medibiztv-720p" tvg-chno="1112" tvg-logo="https://www.medibiztv.com/assets/logo-E76jcvP9.png" group-title="News",1112. MediBizTV HD
+https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
+#EXTINF:-1 tvg-id="munsif-tv-1080p" tvg-chno="1113" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Munsif_TV.png" group-title="News",1113. Munsif TV HD
+https://stream.ottlive.co.in/munsiftv/index.m3u8
+#EXTINF:-1 tvg-id="nation-news-720p" tvg-chno="1115" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nationnews.png" group-title="News",1115. Nation News HD
+https://server.playontv.in/nationnews/index.m3u8
+#EXTINF:-1 tvg-id="naxatra-news-hindi-576p" tvg-chno="1117" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Naxatra_News_Hindi.png" group-title="News",1117. Naxatra News Hindi
+https://d2gvyg6lvauoko.cloudfront.net/230226/naxatranewshindi/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="ndtv-24x7-720p" tvg-chno="1118" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-24x7-in.png" group-title="News",1118. NDTV 24x7 HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
+#EXTINF:-1 tvg-id="ndtv-1080p" tvg-chno="1119" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ndtv-logo-new.svg/1280px-Ndtv-logo-new.svg.png" group-title="News",1119. Ndtv HD
+https://yupprestreamliveus.akamaized.net/v1/vglive-sk-401405/0194a671d8dd1ebd416a3e0a8a4524/0194a67abb941ebd47043cd206ba4f/main.m3u8
+#EXTINF:-1 tvg-id="ndtv-madhya-pradesh-chhattisgarh-1080p" tvg-chno="1120" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MPCG/images/LOGO_HD/image.png" group-title="News",1120. NDTV Madhya Pradesh Chhattisgarh HD
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8
+#EXTINF:-1 tvg-id="ndtv-marathi-1080p" tvg-chno="1121" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_MARATHI/images/LOGO_HD/image.png" group-title="News",1121. NDTV Marathi HD
+https://web-ndtv-marathi.akamaized.net/hls/live/2110470/ndtvmarathi/master_1.m3u8
+#EXTINF:-1 tvg-id="ndtv-profit-1080p" tvg-chno="1122" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-profit-in.png" group-title="News",1122. NDTV Profit HD
+https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8
+#EXTINF:-1 tvg-id="ndtv-rajasthan-1080p" tvg-chno="1123" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_RAJASTHAN/images/LOGO_HD/image.png" group-title="News",1123. NDTV Rajasthan HD
+https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvraj/master_1.m3u8
+#EXTINF:-1 tvg-id="news-1st-576p" tvg-chno="1124" tvg-logo="https://dtil.tmsimg.com/assets/s143587_ld_h15_aa.png?lock=720x540" group-title="News",1124. News 1st
+https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
+#EXTINF:-1 tvg-id="news9live-1080p" tvg-chno="1125" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News9.png" group-title="News",1125. News9Live HD
+https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-general-news-11-576p" tvg-chno="1126" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News11.png" group-title="News",1126. News 11
+https://fta.ektv.in/live/307/master.m3u8
+#EXTINF:-1 tvg-id="news18-assam-north-east-1080p" tvg-chno="1127" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_ASSAM_NORTHSYMHYPEAST/images/LOGO_HD/image.png" group-title="News",1127. News18 Assam North-East HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Assam_North_East_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-bangla-1080p" tvg-chno="1128" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_BANGLA/images/LOGO_HD/image.png" group-title="News",1128. News18 Bangla HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-bihar-jharkhand-1080p" tvg-chno="1129" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-bihar-jharkhand-in.png" group-title="News",1129. News18 Bihar Jharkhand HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Bihar_Jharkhand_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-delhi-ncr-jk-1080p" tvg-chno="1130" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News18JKLH.png" group-title="News",1130. News18 Delhi NCR JK HD
+https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-gujarati-1080p" tvg-chno="1131" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_GUJARATI/images/LOGO_HD/image.png" group-title="News",1131. News18 Gujarati HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-kerala-1080p" tvg-chno="1133" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_KERALA/images/LOGO_HD/image.png" group-title="News",1133. News18 Kerala HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-madhya-pradesh-chhattisgarh-1080p" tvg-chno="1134" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-madhya-pradesh-chhattisgarh-in.png" group-title="News",1134. News18 Madhya Pradesh/Chhattisgarh HD
+https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-marathi-1080p" tvg-chno="1135" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_LOKMAT/images/LOGO_HD/image.png" group-title="News",1135. News18 Marathi HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-punjab-haryana-himachal-1080p" tvg-chno="1137" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_PUNJAB_HARYANA/images/LOGO_HD/image.png" group-title="News",1137. News18 Punjab/Haryana/Himachal HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-rajasthan-1080p" tvg-chno="1138" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-rajasthan-in.png" group-title="News",1138. News18 Rajasthan HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Rajasthan_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-tamil-nadu-1080p" tvg-chno="1139" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS18_TAMIL_NADU/images/LOGO_HD/image.png" group-title="News",1139. News18 Tamil Nadu HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-urdu-1080p" tvg-chno="1140" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-urdu-in.png" group-title="News",1140. News18 Urdu HD
+https://n18syndication.akamaized.net/bpk-tv/News18_Urdu_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="news18-uttar-pradesh-uttarakhand-1080p" tvg-chno="1141" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-uttar-pradesh-uttarakhand-in.png" group-title="News",1141. News18 Uttar Pradesh Uttarakhand HD
+https://n18syndication.akamaized.net/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-news-daily-24-576p" tvg-chno="1144" tvg-logo="https://i.imgur.com/lT8rihP.png" group-title="News",1144. News Daily 24
+https://fta.ektv.in/live/316/master.m3u8
+#EXTINF:-1 tvg-id="news-j-720p-not-24-7" tvg-chno="1147" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_J.png" group-title="News",1147. News J HD
+https://cdn.pishow.tv/ott/live/1279/master.m3u8
+#EXTINF:-1 tvg-id="news-leader-576p" tvg-chno="1148" tvg-logo="https://img-cdn.publive.online/fit-in/360x280/filters:format(webp)/newsleaderlive/media/agency_attachments/2026/04/15/2026-04-15t100517555z-news-leader-640-480-1-sarvajeet-singh-chauhan-2026-04-15-15-35-17.png" group-title="News",1148. News Leader
+https://stream.ottlive.co.in/newsleader/index.m3u8
+#EXTINF:-1 tvg-id="news-live-bangla-1080p" tvg-chno="1149" tvg-logo="https://papaji.freetvindia.com/media/News_Live_Bangla.png" group-title="News",1149. News Live Bangla HD
+https://stream.ottlive.co.in/newslivebangla/index.m3u8
+#EXTINF:-1 tvg-id="news-malayalam-24x7-1080p" tvg-chno="1150" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_MALAYALAM_24X7/images/LOGO_HD/image.png" group-title="News",1150. News Malayalam 24x7 HD
+https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
+#EXTINF:-1 tvg-id="news-marathi-24x7-1080p" tvg-chno="1151" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png" group-title="News",1151. News Marathi 24x7 HD
+https://stream.ottlive.co.in/newsmarathi/index.m3u8
+#EXTINF:-1 tvg-id="news-nation-81-1080p" tvg-chno="1152" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation_81.png" group-title="News",1152. News Nation 81 HD
+https://live.newsnation81.com/newsnation81/newsnation81/index.m3u8
+#EXTINF:-1 tvg-id="news-nation-1080p" tvg-chno="1153" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-nation-in.png" group-title="News",1153. News Nation HD
+https://cc-52950m0v2qv0p.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-52950m0v2qv0p/nntv/national/index.m3u8
+#EXTINF:-1 tvg-id="news-only-1080p" tvg-chno="1154" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Only.png" group-title="News",1154. News Only HD
+https://newsonly.kableone.com/newsonly/master.m3u8
+#EXTINF:-1 tvg-id="news-state-maharashtra-goa-720p" tvg-chno="1155" tvg-logo="https://i.imgur.com/Wl8WMq1.jpg" group-title="News",1155. News State Maharashtra Goa HD
+https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8
+#EXTINF:-1 tvg-id="news-state-mp-chg-1080p" tvg-chno="1156" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png" group-title="News",1156. News State MP & CHG HD
+https://jmp2.uk/stvp-IN4000012ML
+#EXTINF:-1 tvg-id="news-state-punjab-haryana-himachal-1080p" tvg-chno="1157" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Aaj_tak_logo.png" group-title="News",1157. News State Punjab Haryana Himachal HD
+https://jmp2.uk/stvp-IN300083R1
+#EXTINF:-1 tvg-id="news-state-up-uk-1080p" tvg-chno="1158" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_UP_UK/images/LOGO_HD/image.png" group-title="News",1158. News State UP & UK HD
+https://jmp2.uk/stvp-IN3000846P
+#EXTINF:-1 tvg-id="news-tamil-24x7-1080p" tvg-chno="1159" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_TAMIL_24X7/images/LOGO_HD/image.png" group-title="News",1159. News Tamil 24x7 HD
+https://stream.ottlive.co.in/newstamil/index.m3u8
+#EXTINF:-1 tvg-id="news-tv-india-720p" tvg-chno="1160" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_TV_India.png" group-title="News",1160. News TV India HD
+https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
+#EXTINF:-1 tvg-id="non-stop-bharat-576p" tvg-chno="1164" tvg-logo="https://www.lyngsat.com/logo/tv/nn/nonstop-bharat-in.png" group-title="News",1164. Non Stop Bharat
+https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-142-0-0-0-safari-537-36-edg-142-0-0-0-group-title-news-northeast-live-720p" tvg-chno="1165" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png" group-title="News",1165. Northeast Live HD
+https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="nsc9-news-1080p" tvg-chno="1166" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nsc9.png" group-title="News",1166. NSC9 News HD
+https://legitpro.co.in/nsc9/index.m3u8
+#EXTINF:-1 tvg-id="ntv-telugu-1080p" tvg-chno="1167" tvg-logo="https://i.imgur.com/WqTIoWS.png" group-title="News",1167. NTV Telugu HD
+https://mumbai-edge.smartplaytv.in/NTVTelugu/index.m3u8
+#EXTINF:-1 tvg-id="onkar-news-1080p" tvg-chno="1168" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/onkarnews.png" group-title="News",1168. Onkar News HD
+https://stream.ottlive.co.in/onkarnews/index.m3u8
+#EXTINF:-1 tvg-id="only-bharat-576p" tvg-chno="1169" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AMV_NETWORK/images/LOGO_HD/image.png" group-title="News",1169. Only Bharat
+https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8
+#EXTINF:-1 tvg-id="power-tv-india-576p" tvg-chno="1170" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_POWER_TV/images/LOGO_HD/image.png" group-title="News",1170. Power TV (India)
+https://cdn.pishow.tv/ott/live/247/master.m3u8
+#EXTINF:-1 tvg-id="pradesh24-gujarati-1080p" tvg-chno="1171" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pradesh24_Gujarati.png" group-title="News",1171. Pradesh24 Gujarati HD
+https://stream2.livebox.co.in/pradesh24hls/live.m3u8
+#EXTINF:-1 tvg-id="prameya-news7-720p" tvg-chno="1172" tvg-logo="https://dtil.tmsimg.com/assets/s143578_ld_h15_aa.png?lock=720x540" group-title="News",1172. Prameya News7 HD
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8
+#EXTINF:-1 tvg-id="pratham-khabar-24x7-576p" tvg-chno="1173" tvg-logo="https://i.imgur.com/HNsg5Px.png" group-title="News",1173. Pratham Khabar 24x7
+https://livelegitpro.in/hls2/newstime/index.m3u8
+#EXTINF:-1 tvg-id="pratidin-time-576p" tvg-chno="1175" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PRATIDIN_TIME/images/LOGO_HD/image.png" group-title="News",1175. Pratidin Time
+https://cdn.pishow.tv/ott/live/1437/master.m3u8
+#EXTINF:-1 tvg-id="prime9-news-1080p" tvg-chno="1176" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_9_News.png" group-title="News",1176. Prime9 News HD
+https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
+#EXTINF:-1 tvg-id="prime-news-1080p" tvg-chno="1177" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/prime-news-in.png" group-title="News",1177. Prime News HD
+https://stream.ottlive.co.in/primenews/index.m3u8
+#EXTINF:-1 tvg-id="prudent-media-1080p" tvg-chno="1178" tvg-logo="https://i.imgur.com/DG0x4UD.png" group-title="News",1178. Prudent Media HD
+https://prudentmcdn.rixcast.com/prudentm.m3u8
+#EXTINF:-1 tvg-id="public-tv-720p" tvg-chno="1180" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_TV/images/LOGO_HD/image.png" group-title="News",1180. Public TV HD
+https://cdn.pishow.tv/ott/live/439/master.m3u8
+#EXTINF:-1 tvg-id="pudhari-news-576p" tvg-chno="1181" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUDHARI_NEWS/images/LOGO_HD/image.png" group-title="News",1181. Pudhari News
+https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="puthiya-thalaimurai-576p" tvg-chno="1182" tvg-logo="https://dtil.tmsimg.com/assets/s143692_ld_h15_aa.png?lock=720x540" group-title="News",1182. Puthiya Thalaimurai
+https://cdn.pishow.tv/ott/live/1261/master.m3u8
+#EXTINF:-1 tvg-id="puthiya-thalaimurai-express-720p" tvg-chno="1183" tvg-logo="https://www.lyngsat.com/logo/tv/pp/puthiya-thalaimurai-express-in.png" group-title="News",1183. Puthiya Thalaimurai Express HD
+https://samitaorigin.tangotv.in/PUTHIYAEXPRESS/SAMITAORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="raatdin-bangla-720p" tvg-chno="1184" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png" group-title="News",1184. Raatdin Bangla HD
+https://server.playontv.in/raatdinbangla/index.m3u8
+#EXTINF:-1 tvg-id="rdx-goa-720p-geo-blocked" tvg-chno="1185" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/RDX_News.png" group-title="News",1185. RDX Goa HD
+https://g5nl6xoalpq6-hls-live.5centscdn.com/rdxgoa/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="real-news-kerala-1080p-not-24-7" tvg-chno="1186" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Real_News_Kerala.png" group-title="News",1186. Real News Kerala HD
+https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="republic-bangla-576p" tvg-chno="1187" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOT_BANGLA/images/LOGO_HD/image.png" group-title="News",1187. Republic Bangla
+https://cdn.pishow.tv/ott/live/270/master.m3u8
+#EXTINF:-1 tvg-id="republic-kannada-720p" tvg-chno="1188" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RSYMDOTKANNADA/images/LOGO_HD/image.png" group-title="News",1188. Republic Kannada HD
+https://mumbai-edge.smartplaytv.in/republickannada/index.m3u8
+#EXTINF:-1 tvg-id="republic-tv-1080p" tvg-chno="1189" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/republic-tv-in.png" group-title="News",1189. Republic TV HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/RepublicTV.m3u8
+#EXTINF:-1 tvg-id="rozana-spokesman-1080p" tvg-chno="1190" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" group-title="News",1190. Rozana Spokesman HD
+https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
+#EXTINF:-1 tvg-id="rt-india-1080p" tvg-chno="1191" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a0/Russia-today-logo.svg" group-title="News",1191. RT India HD
+https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
+#EXTINF:-1 tvg-id="sach-bedhadak-576p" tvg-chno="1192" tvg-logo="https://dtil.tmsimg.com/assets/s158864_ld_h15_aa.png?lock=720x540" group-title="News",1192. Sach Bedhadak
+https://sbnews.nexcdn.online/sbnews/live/index.m3u8
+#EXTINF:-1 tvg-id="sakshi-tv-1080p" tvg-chno="1193" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SAKSHI_TV/images/LOGO_HD/image.png" group-title="News",1193. Sakshi TV HD
+https://stream.ottlive.co.in/sakshitv/index.m3u8
+#EXTINF:-1 tvg-id="salaam-tv-720p" tvg-chno="1194" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/salaam-tv-in.png" group-title="News",1194. Salaam TV HD
+https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8
+#EXTINF:-1 tvg-id="like-gecko-chrome-147-0-0-0-safari-537-36-group-title-news-samachar-plus-24x7-576p" tvg-chno="1195" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Samachar_Plus.png" group-title="News",1195. Samachar Plus 24x7
+https://fta.ektv.in/live/589/master.m3u8
+#EXTINF:-1 tvg-id="sandesh-news-1080p" tvg-chno="1197" tvg-logo="https://dtil.tmsimg.com/assets/s143755_ld_h15_aa.png?lock=720x540" group-title="News",1197. Sandesh News HD
+https://stream.ottlive.co.in/sandeshnews/index.m3u8
+#EXTINF:-1 tvg-id="sudarshan-news-1080p" tvg-chno="1200" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sudarshan-news-in.png" group-title="News",1200. Sudarshan News HD
+https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="surya-samachar-576p" tvg-chno="1201" tvg-logo="https://i.imgur.com/vxs1kRB.png" group-title="News",1201. Surya Samachar
+https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
+#EXTINF:-1 tvg-id="suvarna-news-sd-576p" tvg-chno="1202" tvg-logo="https://i.imgur.com/0H1HObK.png" group-title="News",1202. Suvarna News SD
+https://streams.tangotv.in/SUVARNANEWS/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="swadesh-news-720p" tvg-chno="1203" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png" group-title="News",1203. Swadesh News HD
+https://cdn.pishow.tv/ott/live/465/master.m3u8
+#EXTINF:-1 tvg-id="swaraj-express-smbc-576p" tvg-chno="1204" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/swaraj-express-smbc-in.png" group-title="News",1204. Swaraj Express SMBC
+https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
+#EXTINF:-1 tvg-id="swatantra-tv-1080p" tvg-chno="1205" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swatantra_News.png" group-title="News",1205. Swatantra TV HD
+https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
+#EXTINF:-1 tvg-id="t-news-720p" tvg-chno="1206" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540" group-title="News",1206. T News HD
+https://cdn.pishow.tv/ott/live/385/master.m3u8
+#EXTINF:-1 tvg-id="tamil-janam-576p" tvg-chno="1207" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Janam_Tamil.png" group-title="News",1207. Tamil Janam
+https://mumt01.tangotv.in/O5aw8Zn3JANAMTVTAMIL/index.m3u8
+#EXTINF:-1 tvg-id="the-unmute-1080p" tvg-chno="1208" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/unmute.png" group-title="News",1208. The Unmute HD
+https://stream.ottlive.co.in/unmute/index.m3u8
+#EXTINF:-1 tvg-id="the-voice-tv-1080p" tvg-chno="1209" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/thevoicetv.png" group-title="News",1209. The Voice TV HD
+https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
+#EXTINF:-1 tvg-id="tnp-news-1080p" tvg-chno="1211" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png" group-title="News",1211. TNP News HD
+https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8
+#EXTINF:-1 tvg-id="top-news-marathi-1080p" tvg-chno="1212" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png" group-title="News",1212. Top News Marathi HD
+https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
+#EXTINF:-1 tvg-id="ttn24-720p" tvg-chno="1213" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TTN24.png" group-title="News",1213. Ttn24 HD
+https://stream.joytvindia.com/stream/hls/ttn24/index.m3u8
+#EXTINF:-1 tvg-id="tv7-bharat-1080p" tvg-chno="1214" tvg-logo="https://tv7bharat.tv/wp-content/uploads/2023/07/Logo-Bharat.jpg" group-title="News",1214. TV7 Bharat HD
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8
+#EXTINF:-1 tvg-id="tv7-national-1080p" tvg-chno="1215" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV7_National_HD.png" group-title="News",1215. TV7 National HD
+https://stream.ottlive.co.in/tv7national/index.m3u8
+#EXTINF:-1 tvg-id="tv9-bangla-1080p" tvg-chno="1216" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_BANGLA/images/LOGO_HD/image.png" group-title="News",1216. TV9 Bangla HD
+https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
+#EXTINF:-1 tvg-id="tv9-gujarati-1080p" tvg-chno="1217" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_GUJARATI/images/LOGO_HD/image.png" group-title="News",1217. TV9 Gujarati HD
+https://amg01106-amg01106c6-amgplt0747.playout.now3.amagi.tv/amg01106c6/hls.m3u8
+#EXTINF:-1 tvg-id="tv9-kannada-1080p" tvg-chno="1218" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_KANNADA/images/LOGO_HD/image.png" group-title="News",1218. TV9 Kannada HD
+https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8
+#EXTINF:-1 tvg-id="tv9-marathi-1080p" tvg-chno="1219" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_MARATHI/images/LOGO_HD/image.png" group-title="News",1219. TV9 Marathi HD
+https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
+#EXTINF:-1 tvg-id="tv9-telugu-1080p" tvg-chno="1220" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TV9_TELUGU_NEWS/images/LOGO_HD/image.png" group-title="News",1220. TV9 Telugu HD
+https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
+#EXTINF:-1 tvg-id="tv27-news-1080p" tvg-chno="1221" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV27_News.png" group-title="News",1221. TV27 News HD
+https://stream.ottlive.co.in/tv27/index.m3u8
+#EXTINF:-1 tvg-id="tv30-india-1080p" tvg-chno="1222" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV30India.png" group-title="News",1222. TV30 India HD
+https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
+#EXTINF:-1 tvg-id="tv45-1080p" tvg-chno="1223" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png" group-title="News",1223. Tv45 HD
+https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
+#EXTINF:-1 tvg-id="up-now-720p" tvg-chno="1225" tvg-logo="https://papaji.freetvindia.com/media/channels/Upnow.png" group-title="News",1225. Up Now HD
+http://45.122.122.61:8080/UPNOW/video.m3u8
+#EXTINF:-1 tvg-id="velicham-tv-576p" tvg-chno="1226" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e4/Logo_of_Velicham_TV.png" group-title="News",1226. Velicham TV
+https://mumbai-edge.smartplaytv.in/Velichamtv/index.m3u8
+#EXTINF:-1 tvg-id="vistaar-news-1080p" tvg-chno="1228" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VISTAAR_NEWS/images/LOGO_HD/image.png" group-title="News",1228. Vistaar News HD
+https://stream.ottlive.co.in/vistaartv/index.m3u8
+#EXTINF:-1 tvg-id="vr-live-720p" tvg-chno="1229" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/VRLive.png" group-title="News",1229. VR Live HD
+https://channel.vrlivegujarat.com/hls/vrchannel.m3u8
+#EXTINF:-1 tvg-id="vtv-news-1080p" tvg-chno="1230" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_VTV_GUJARATI/images/LOGO_HD/image.png" group-title="News",1230. VTV News HD
+https://d2lk5u59tns74c.cloudfront.net/out/v1/bbbd0954bad143e783c4bd3ab6ed05bc/index.m3u8
+#EXTINF:-1 tvg-id="world-punjabi-tv-1080p" tvg-chno="1231" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" group-title="News",1231. World Punjabi TV HD
+https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8
+#EXTINF:-1 tvg-id="zee-24-kalak-720p" tvg-chno="1232" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-24-kalak-in.png" group-title="News",1232. Zee 24 Kalak HD
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8
+#EXTINF:-1 tvg-id="zee-24-taas-720p" tvg-chno="1233" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-24-taas-in.png" group-title="News",1233. Zee 24 Taas HD
+https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
+#EXTINF:-1 tvg-id="zee-bihar-jharkhand-720p" tvg-chno="1234" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bihar-jharkhand-in.png" group-title="News",1234. Zee Bihar Jharkhand HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8
+#EXTINF:-1 tvg-id="zee-business-1080p" tvg-chno="1235" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-business-in.png" group-title="News",1235. Zee Business HD
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8
+#EXTINF:-1 tvg-id="zee-delhi-ncr-haryana-720p" tvg-chno="1236" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-delhi-ncr-haryana-in.png" group-title="News",1236. Zee Delhi NCR Haryana HD
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8
+#EXTINF:-1 tvg-id="zee-kannada-news-720p" tvg-chno="1237" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-kannada-news-in.png" group-title="News",1237. Zee Kannada News HD
+https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
+#EXTINF:-1 tvg-id="zee-madhya-pradesh-chhattisgarh-720p" tvg-chno="1238" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002316X5.png?lock=720x540" group-title="News",1238. Zee Madhya Pradesh Chhattisgarh HD
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
+#EXTINF:-1 tvg-id="zee-punjab-haryana-himachal-720p" tvg-chno="1239" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-punjab-haryana-himachal-in.png" group-title="News",1239. Zee Punjab Haryana Himachal HD
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/65eed269-2f3a-4dd0-ac89-d18959af28e3/main.m3u8
+#EXTINF:-1 tvg-id="zee-rajasthan-720p" tvg-chno="1240" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-rajasthan-in.png" group-title="News",1240. Zee Rajasthan HD
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8
+#EXTINF:-1 tvg-id="zee-tamil-news-720p" tvg-chno="1241" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-tamil-news-in.png" group-title="News",1241. Zee Tamil News HD
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/ZMCL/ZeeTamilNews.m3u8
+#EXTINF:-1 tvg-id="zee-telugu-news-720p" tvg-chno="1242" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-telugu-news-in.png" group-title="News",1242. Zee Telugu News HD
+https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8
+#EXTINF:-1 tvg-id="zee-uttar-pradesh-uttarakhand-720p" tvg-chno="1243" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-uttar-pradesh-uttarakhand-in.png" group-title="News",1243. Zee Uttar Pradesh/Uttarakhand HD
+https://duw35ict5q7th.cloudfront.net/index_3.m3u8
+#EXTINF:-1 tvg-id="zillarbarta-news" tvg-chno="1244" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="News",1244. ZillarBarta News
+https://server.zillarbarta.com/zillarbarta/index.m3u8
+#EXTINF:-1 tvg-id="berita-rtm-1080p" tvg-chno="1456" tvg-logo="https://i.imgur.com/1Xzxsgl.png" group-title="News",1456. Berita RTM HD
+https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5

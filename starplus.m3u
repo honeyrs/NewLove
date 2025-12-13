@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="pioneer-977-star-plus" tvg-chno="1" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/STAR_PLUS.webp" group-title="Entertainment",1. STAR PLUS
+http://202.65.134.50/live/977/master.m3u8
+#EXTINF:-1 tvg-id="pioneer-1179-star-plus-hd" tvg-chno="2" tvg-logo="https://epg.pioneerdigitaltv.in/bucket/channellogos/STAR_PLUS_HD.webp" group-title="Entertainment",2. STAR PLUS HD
+http://202.65.134.50/live/1179/master.m3u8
