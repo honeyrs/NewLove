@@ -5,6 +5,13 @@ Every URL was HTTP-verified before being added: **1308 of 1465 channels are live
 
 ---
 
+## Links
+
+| What | URL |
+|---|---|
+| Playlist (1308 channels) | https://raw.githubusercontent.com/honeyrs/NewLove/main/watertv.m3u |
+| EPG guide (only these channels) | https://raw.githubusercontent.com/honeyrs/NewLove/epg/epg.xml.gz |
+
 ## Files
 
 | File | Channels | What it is |
@@ -41,8 +48,9 @@ It only answers requests whose UA looks like a native Android HTTP stack.
 2. Fill in:
    - **Name:** `WaterTV`
    - **Playlist URL:** the **raw** link of `watertv.m3u`, e.g.
-     `https://raw.githubusercontent.com/<your-user>/<your-repo>/main/watertv.m3u`
+     `https://raw.githubusercontent.com/honeyrs/NewLove/main/watertv.m3u`
    - **User agent (optional):** `okhttp/4.12.0`  ← do not leave this empty
+   - **EPG / Guide URL:** the link from [Links](#links) above
 3. Save → let the guide load → play.
 
 Streams are fetched **directly from the CDN**; there is no proxy in the media path. The playlist itself is only downloaded once.
@@ -64,10 +72,10 @@ Streams are fetched **directly from the CDN**; there is no proxy in the media pa
 the playlist channel-for-channel instead of by name.
 
 ```
-Guide URL : https://raw.githubusercontent.com/<your-user>/<your-repo>/epg/epg.xml.gz
+Guide URL  : https://raw.githubusercontent.com/honeyrs/NewLove/epg/epg.xml.gz
 ```
 
-- Rebuilt daily by `.github/workflows/epg.yml` (05:00 IST) on a single-commit `epg` branch,
+- Rebuilt every 3 hours by `.github/workflows/epg.yml` on a single-commit `epg` branch,
   so the URL never changes and the repo does not grow.
 - Current coverage: **474 of 1308 channels** have a schedule, 4 days ahead.
   The rest show name + logo only — public Indian EPG dumps do not carry every

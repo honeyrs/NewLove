@@ -2,7 +2,7 @@ name: Update EPG
 
 on:
   schedule:
-    - cron: "30 23 * * *"   # 05:00 IST daily
+    - cron: "0 */3 * * *"   # every 3 hours
   workflow_dispatch:
   push:
     paths:
