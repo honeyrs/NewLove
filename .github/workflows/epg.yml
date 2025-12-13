@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -26,19 +28,30 @@ jobs:
       - name: Build guide for our channels only
         run: python3 tools/build_epg.py
 
-      - name: Publish to epg branch (single commit, stable raw URL)
+      - name: Commit epg.xml.gz to main (no history bloat)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -e
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p /tmp/out
-          cp epg.xml.gz /tmp/out/epg.xml.gz
-          git checkout --orphan epg-tmp
-          git rm -rf . >/dev/null 2>&1 || true
-          cp /tmp/out/epg.xml.gz ./epg.xml.gz
           git add epg.xml.gz
-          git commit -m "EPG $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push --force origin epg-tmp:epg
-          echo "Published: https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/epg/epg.xml.gz"
+          if git diff --cached --quiet; then
+            echo "EPG unchanged, nothing to commit"
+            exit 0
+          fi
+          msg="EPG $(date -u +%Y-%m-%dT%H:%MZ)"
+          last_author=$(git log -1 --pretty=%ae)
+          last_subject=$(git log -1 --pretty=%s)
+          # If the previous commit is our own EPG commit, amend it instead of
+          # adding another ~2.4 MB blob to history on every run.
+          if [ "$last_author" = "41898282+github-actions[bot]@users.noreply.github.com" ] && [ "${last_subject#EPG }" != "$last_subject" ]; then
+            git commit --amend -m "$msg" --quiet
+            git push --force origin HEAD:main
+            echo "amended previous EPG commit"
+          else
+            git commit -m "$msg" --quiet
+            git push origin HEAD:main
+            echo "new EPG commit"
+          fi
+          echo "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/epg.xml.gz"

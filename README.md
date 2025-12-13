@@ -10,7 +10,7 @@ Every URL was HTTP-verified before being added: **1308 of 1465 channels are live
 | What | URL |
 |---|---|
 | Playlist (1308 channels) | https://raw.githubusercontent.com/honeyrs/NewLove/main/watertv.m3u |
-| EPG guide (only these channels) | https://raw.githubusercontent.com/honeyrs/NewLove/epg/epg.xml.gz |
+| EPG guide (only these channels) | https://raw.githubusercontent.com/honeyrs/NewLove/main/epg.xml.gz |
 
 ## Files
 
@@ -72,11 +72,11 @@ Streams are fetched **directly from the CDN**; there is no proxy in the media pa
 the playlist channel-for-channel instead of by name.
 
 ```
-Guide URL  : https://raw.githubusercontent.com/honeyrs/NewLove/epg/epg.xml.gz
+Guide URL  : https://raw.githubusercontent.com/honeyrs/NewLove/main/epg.xml.gz
 ```
 
-- Rebuilt every 3 hours by `.github/workflows/epg.yml` on a single-commit `epg` branch,
-  so the URL never changes and the repo does not grow.
+- Rebuilt every 3 hours by `.github/workflows/epg.yml` and committed straight to `main`
+  (the previous EPG commit is amended, so history never grows by more than one copy).
 - Current coverage: **474 of 1308 channels** have a schedule, 4 days ahead.
   The rest show name + logo only — public Indian EPG dumps do not carry every
   pay channel (Star / Zee / Sony / Dangal feeds are frequently absent).
